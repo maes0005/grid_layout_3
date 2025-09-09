@@ -1,0 +1,29 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 90%;
+  height: auto;
+  display: block;
+}
+
+.grid_2col_1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  background-color: aqua;
+}
+
+@media (width >= 800px) {
+  .grid_2col_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+  }
+
+  .order {
+    order: -1;
+  }
+}
